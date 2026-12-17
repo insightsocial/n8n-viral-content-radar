@@ -81,7 +81,7 @@ Credits are per call and per endpoint. Failed calls and empty results cost nothi
 | One run, no transcripts | 60 |
 
 A weekday schedule is about 22 runs a month: about 3,520 credits with one transcript, or 1,320
-without. Pro includes 10,000 credits a month. The free plan's 500 covers eight runs without
+without. Pro includes 10,000 API credits a month. The free plan's 500 covers eight runs without
 transcripts. If someone made the same search within the last hour, the shared cache can answer
 it for less (2 credits instead of 10). Plans are at
 [insightsocial.app/pricing](https://www.insightsocial.app/pricing).
